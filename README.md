@@ -1,4 +1,4 @@
-# React Router tutorial project (GreatStack) - rebuilt from the video
+# React Router tutorial project (GreatStack)
 
 ## Run it
 1. Install packages (once):
