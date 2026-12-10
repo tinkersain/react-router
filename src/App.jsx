@@ -4,6 +4,8 @@ import { Route, createBrowserRouter, createRoutesFromElements, RouterProvider } 
 import About from './pages/About'
 import RootLayout from './layout/RootLayout'
 import NotFound from './components/NotFound'
+import Jobs from './pages/Jobs'
+import JobDetails from './pages/JobDetails'
 
 const App = () => {
 
@@ -13,6 +15,8 @@ const App = () => {
         <Route index element={<Home />} />
         <Route path='products' element={<Products />} />
         <Route path='about' element={<About />} />
+        <Route path='jobs' element={<Jobs />} />
+        <Route path='jobs/:id' element={<JobDetails />} />
         <Route path='*' element={<NotFound/>}/>
       </Route>
     )
